@@ -8,7 +8,7 @@
 
 - **执行前检测**：调用 Skill 或执行其脚本前自动扫描，快速给出安全 / 注意 / 危险判定
 - **Skill Vetter**：0-100 风险评分、能力清单（命令执行、联网、外传、凭据、持久化、隐私、提示词、混淆、破坏、供应链）、外部域名与可疑外传域名识别
-- **插件化防护**：一条 `plugin install` 接入 Trae / WorkBuddy / CodeBuddy / Claude Code，通过 PreToolUse Hook 核查：
+- **插件化防护**：一条 `plugin install` 接入 Trae / WorkBuddy ，通过 PreToolUse Hook 核查：
   - 危险：阻止操作（退出码 2）并弹窗警告
   - 注意：弹窗提醒并由宿主询问是否继续
   - 安全：静默放行
