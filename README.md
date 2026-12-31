@@ -1,6 +1,6 @@
 # SkillGuard
 
-轻量级 **Skill 安全检测与防护工具**，参考 [anthropics/skills PR #83](https://github.com/anthropics/skills/pull/83) 的检测思路，适配 macOS / Windows，单文件零第三方依赖（发布二进制仅需系统 Python 运行脚本模式）。
+轻量级 **Skill 安全检测与防护工具**，参考 [anthropics/skills PR #83](https://github.com/anthropics/skills/pull/83) 的检测思路（40+ 恶意模式、跨文件数据流分析、风险分级），适配 macOS / Windows，单文件零第三方依赖（发布二进制仅需系统 Python 运行脚本模式）。
 
 当前发布版本：**v0.0.1**（macOS 与 Windows 安装包统一版本）。
 
